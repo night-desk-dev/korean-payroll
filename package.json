@@ -1,0 +1,44 @@
+{
+  "name": "korean-payroll",
+  "version": "0.1.0",
+  "description": "대한민국 급여 실수령액·4대보험·근로소득 간이세액·주휴수당·최저임금·퇴직금·퇴직소득세 계산 엔진 (법령 원문 근거 포함). Korean payroll, social insurance and income tax calculator.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": [
+    "korea", "korean", "payroll", "salary", "net-salary", "income-tax", "social-insurance",
+    "national-pension", "health-insurance", "minimum-wage", "severance-pay", "withholding-tax",
+    "실수령액", "연봉", "4대보험", "근로소득세", "간이세액표", "퇴직금", "주휴수당", "최저임금"
+  ],
+  "author": "SemKorea <contact@semkorea.com> (https://semkorea.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/night-desk-dev/korean-payroll#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/night-desk-dev/korean-payroll.git"
+  },
+  "bugs": {
+    "url": "https://github.com/night-desk-dev/korean-payroll/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
